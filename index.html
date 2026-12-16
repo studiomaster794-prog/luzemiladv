@@ -63,19 +63,37 @@
         </div>
 
         <div class="hero__visual">
-          <div class="arco">
-            <div class="arco__inner">
-              <img class="arco__logo" src="assets/logo-completa.png" alt="Luz e Milhomens Advocacia" width="1000" height="628">
-            </div>
-          </div>
-          <div class="hero__nomes">
-            <div>
-              <strong>Dr. Samir Luz</strong>
-              <span>Advogado</span>
-            </div>
-            <div>
-              <strong>Dra. Vitória Milhomens</strong>
-              <span>Advogada</span>
+          <div class="cartao-marca">
+            <svg class="cartao-marca__onda cartao-marca__onda--topo" viewBox="0 0 260 150" aria-hidden="true">
+              <defs>
+                <linearGradient id="ouro-onda" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f5df9c"/>
+                  <stop offset="50%" stop-color="#c99e42"/>
+                  <stop offset="100%" stop-color="#7a5a18"/>
+                </linearGradient>
+              </defs>
+              <path d="M-10,125 C45,55 125,18 240,-10 L260,-10 L260,8 C155,34 80,74 12,145 Z" fill="url(#ouro-onda)" opacity=".9"/>
+              <path d="M-10,92 C35,38 100,8 185,-10 L215,-10 C130,15 62,48 -10,114 Z" fill="url(#ouro-onda)" opacity=".45"/>
+            </svg>
+            <svg class="cartao-marca__onda cartao-marca__onda--base" viewBox="0 0 260 150" aria-hidden="true">
+              <path d="M270,25 C215,95 135,132 20,160 L0,160 L0,142 C105,116 180,76 248,5 Z" fill="url(#ouro-onda)" opacity=".9"/>
+              <path d="M270,58 C225,112 160,142 75,160 L45,160 C130,135 198,102 270,36 Z" fill="url(#ouro-onda)" opacity=".45"/>
+            </svg>
+
+            <img class="cartao-marca__logo" src="assets/logo-completa.png" alt="Luz e Milhomens Advocacia" width="1000" height="628">
+
+            <div class="cartao-marca__nomes">
+              <div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-balanca"/></svg>
+                <strong>Dr. Samir Luz</strong>
+                <span>Advogado</span>
+              </div>
+              <div class="cartao-marca__divisor" aria-hidden="true"></div>
+              <div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-balanca"/></svg>
+                <strong>Dra. Vitória Milhomens</strong>
+                <span>Advogada</span>
+              </div>
             </div>
           </div>
         </div>
