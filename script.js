@@ -20,12 +20,5 @@ menuBtn.addEventListener('click', () => {
 menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', fecharMenu));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecharMenu(); });
 
-// Vídeo da logo: respeita quem prefere menos movimento
-const video = document.querySelector('.arco__video');
-if (video && matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  video.removeAttribute('autoplay');
-  video.pause();
-}
-
 // Ano atual no rodapé
 document.getElementById('ano').textContent = new Date().getFullYear();
